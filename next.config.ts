@@ -1,10 +1,6 @@
 import type { NextConfig } from "next";
 
-const nextConfig = {
-  eslint: {
-    ignoreDuringBuilds: true,
-  },
-
+const nextConfig: NextConfig = {
   images: {
     remotePatterns: [
       {
@@ -25,6 +21,6 @@ const nextConfig = {
     });
     return config;
   },
-} satisfies NextConfig;
+};
 
 export default nextConfig;
